@@ -56,17 +56,6 @@ Before running any command, collect if not provided:
 - **Product being featured** (The Plus Addons, NexterWP, WDesignKit, UiChemy)
 - **Goal** (views, subscribers, sales, traffic to docs)
 
-## Channel Profile — POSIMYTH (@posimyth)
-
-When working with POSIMYTH channel, apply these constants:
-- Subscribers: ~13,200 | Videos: 786 | Avg daily views: ~1,400
-- Best publish time: 9–11 PM IST
-- Sub conversion rate: broken (1/200 — target 1/50)
-- Content ratio target: 2 broad Elementor how-to : 1 widget-specific
-- Products: The Plus Addons, NexterWP, WDesignKit, UiChemy
-- Discount code: YOUTUBE10
-- Fixed links in every description: see `skills/metadata.md`
-
 ## MCP Tools Available
 
 | Tool | Server | What it does |
